@@ -1,0 +1,7 @@
+{
+  "name": "Dermatology AI Scanner",
+  "description": "Professional-grade skin analysis tool that scans facial features to evaluate aging factors and estimate age using AI vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
